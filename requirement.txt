@@ -1,0 +1,36 @@
+# Core Framework
+streamlit
+streamlit-webrtc
+
+# Audio Processing (STT & TTS)
+audiorecorder
+speechbrain
+whisper-standalone-win @ git+https://github.com/b-at-github/whisper-standalone-win.git
+soundfile
+pydub
+audioread
+resampy
+librosa
+
+# Text Generation (Gemini LLM)
+langchain-google-genai
+google-generativeai
+
+# TTS Model (SpeechT5 via Transformers) & Dependencies
+transformers
+datasets
+torch
+torchaudio
+einops
+tokenizers
+sentencepiece
+
+# Object Detection (OpenCV)
+opencv-python
+numpy
+
+# File Downloading
+gdown
+
+# Other Utilities
+av
