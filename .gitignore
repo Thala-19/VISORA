@@ -1,0 +1,4 @@
+# Folder cache Python
+__pycache__/
+
+googleapi.env
