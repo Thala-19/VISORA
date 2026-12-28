@@ -6,14 +6,14 @@ An AI Speech-to-Speech model for assisting visually impaired people. This reposi
 
 ### Repository Files
 
-- `whole.py` — Main Streamlit application script
-- `opencv_camera.py` — OpenCV camera handling module
-- `gemini_module.py` — Gemini API integration module
-- `tts_model.py` — Text-to-speech model module
-- `frozen_inference_graph.pb` — Pre-trained SSD MobileNet frozen inference graph
-- `ssd_mobilenet_v3_large_coco_2020_01_14.pbtxt` — Model configuration file
-- `requirement.txt` — Python dependencies list
-- `objects.txt`, `output.txt`, `transcript.txt` — Data and runtime text files
+- `whole.py` : Main Streamlit application script
+- `opencv_camera.py` : OpenCV camera handling module
+- `gemini_module.py` : Gemini API integration module
+- `tts_model.py` : Text-to-speech model module
+- `frozen_inference_graph.pb` : Pre-trained SSD MobileNet frozen inference graph
+- `ssd_mobilenet_v3_large_coco_2020_01_14.pbtxt` : Model configuration file
+- `requirement.txt` : Python dependencies list
+- `objects.txt`, `output.txt`, `transcript.txt` : Data and runtime text files
 
 ### Script Overview
 
@@ -78,7 +78,7 @@ Contributions are welcome! Feel free to open an issue to discuss changes or subm
 ## Authors and acknowledgment
 
 - **Thala-19 (Meyathala Razditya)** — Repository creator and maintainer
-- **owenputra6 (Owen Putra)** — Contributor
+- **owenputra6 (Owen Putra)** — Program Co-Creator
 
 ## License
 
